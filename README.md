@@ -1,4 +1,4 @@
-# Phishing Website Detection at a Fixed False-Positive Rate
+# Phishing Website Detection with Built-In Feature Selection
 
 DS 4021 – Machine Learning, Final Project
 
@@ -6,12 +6,52 @@ DS 4021 – Machine Learning, Final Project
 
 ## Research question
 
-At a fixed 5% false-positive rate, how much phishing-detection recall do support vector machine,
-random forest, gradient boosting, and neural network classifiers lose when restricted to features
-computed from the URL alone, compared with the full set of URL, page-content, and external-service
-features?
+Using all 87 features, with a feature selection step built into each model’s pipeline, which classifier (penalized logistic regression, support vector machine, random forest, gradient boosting or neural network) most accurately detects phishing websites, and what features do they select?
 
-We are using an L1-regularized logistic regression to serve as the baseline for this research question.
+## Repository contents
+
+### 1. Software and platform
+
+- **Python**
+- **Environment:** Jupyter notebooks (run in Google Colab and/or locally)
+- **Packages:** pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch
+- **Operating system:** [e.g. macOS 15 / Windows 11 / Linux (Google Colab)]
+
+### 2. Folder map
+
+```
+phishing-detection-ds4021/
+├── README.md
+├── make_split.py                       # recreates the 80/20 split
+├── final_report.pdf                    # 1–2 page final report
+├── Data/
+│   ├── phishing_train.csv              # 80% training set
+│   └── phishing_reporting.csv          # 20% reporting set (final evaluation only)
+├── NOTEBOOKS/
+│   ├── [descriptive_analysis].ipynb    # exploratory visualizations + summary statistics
+│   ├── [file].ipynb                    # Student 1
+│   ├── [file].ipynb                    # Student 2
+│   ├── [file].ipynb                    # Student 3
+│   └── [final_evaluation].ipynb        # best model on the reporting set
+└── OUTPUT/                             # figures and tables saved by the notebooks
+```
+
+  
+### 3. Group member responsibilities
+
+| Group member | Modeling assignment | Notebook |
+|---|---|---|
+| Griff | Student 1: Penalized logistic regression + Support vector machine | `NOTEBOOKS/[file].ipynb` |
+| Huda | Student 2: Random forest + Gradient boosting | `NOTEBOOKS/[file].ipynb` |
+| Will | Student 3: Neural network (PyTorch) | `NOTEBOOKS/[file].ipynb` |
+
+## Shared modeling setup
+
+So that all models are compared fairly, every notebook uses:
+- **Data:** `Data/phishing_train.csv` only; `url` dropped; outcome `status` (phishing = 1, legitimate = 0)
+- **Cross-validation:** 5-fold `StratifiedKFold(shuffle=True, random_state=42)`
+- **Main metric:** accuracy (best model chosen by mean CV accuracy); ROC AUC, F1 and confusion matrices also reported
+- **Feature selection:** inside each model's pipeline, so it is refit within every CV fold (no data leakage)
 
 ## Data
 
@@ -31,7 +71,7 @@ doi: [10.17632/c2gw7fy2j4.3](https://doi.org/10.17632/c2gw7fy2j4.3), file `datas
 
 | File | Rows | Use |
 |---|---|---|
-| `phishing_train.csv` | 9,144 (80%) | All exploration, tuning, cross-validation and threshold selection |
+| `phishing_train.csv` | 9,144 (80%) | All exploration, tuning, cross-validation |
 | `phishing_reporting.csv` | 2,286 (20%) | **Untouched until the final evaluation.** Do not open, plot or summarize it before then. |
 
 The split is stratified on `status` with `random_state=42`. To reproduce it:
