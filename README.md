@@ -29,7 +29,7 @@ phishing-detection-ds4021/
 │   └── phishing_reporting.csv          # 20% reporting set (final evaluation only)
 ├── NOTEBOOKS/
 │   ├── [descriptive_analysis].ipynb    # exploratory visualizations + summary statistics
-│   ├── [file].ipynb                    # Student 1
+│   ├── Student1_LogReg_SVM_Berry.ipynb # Student 1
 │   ├── [file].ipynb                    # Student 2
 │   ├── [file].ipynb                    # Student 3
 │   └── [final_evaluation].ipynb        # best model on the reporting set
@@ -41,7 +41,7 @@ phishing-detection-ds4021/
 
 | Group member | Modeling assignment | Notebook |
 |---|---|---|
-| Griff | Student 1: Penalized logistic regression + Support vector machine | `NOTEBOOKS/[file].ipynb` |
+| Griff | Student 1: Penalized logistic regression + Support vector machine | `NOTEBOOKS/Student1_LogReg_SVM_Berry.ipynb` |
 | Huda | Student 2: Random forest + Gradient boosting | `NOTEBOOKS/[file].ipynb` |
 | Will | Student 3: Neural network (PyTorch) | `NOTEBOOKS/[file].ipynb` |
 
