@@ -22,18 +22,18 @@ Using all 87 features, with a feature selection step built into each model’s p
 ```
 phishing-detection-ds4021/
 ├── README.md
-├── make_split.py                       # recreates the 80/20 split
-├── final_report.pdf                    # 1–2 page final report
+├── make_split.py                          # recreates the 80/20 split
+├── final_report.pdf                       # 1–2 page final report
 ├── Data/
-│   ├── phishing_train.csv              # 80% training set
-│   └── phishing_reporting.csv          # 20% reporting set (final evaluation only)
+│   ├── phishing_train.csv                 # 80% training set
+│   └── phishing_reporting.csv             # 20% reporting set (final evaluation only)
 ├── NOTEBOOKS/
-│   ├── descriptive_analysis.ipynb      # exploratory visualizations + summary statistics
+│   ├── descriptive_analysis.ipynb         # exploratory visualizations + summary statistics
 │   ├── Student1_LogReg_SVM_Berry.ipynb 
 │   ├── Student_2_IndividualComponent.ipynb                    
 │   ├── Student3_NeuralNet_Boonin.ipynb
-│   └── [final_evaluation].ipynb        # best model on the reporting set
-└── OUTPUT/                             # figures and tables saved by the notebooks
+│   └── [Final_Evaluation_Notebook].ipynb  # best model on the reporting set
+└── OUTPUT/                                # figures and tables saved by the notebooks
 ```
 
   
