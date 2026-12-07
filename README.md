@@ -31,7 +31,7 @@ phishing-detection-ds4021/
 │   ├── [descriptive_analysis].ipynb    # exploratory visualizations + summary statistics
 │   ├── Student1_LogReg_SVM_Berry.ipynb 
 │   ├── Student_2_IndividualComponent.ipynb                    
-│   ├── [file].ipynb                    
+│   ├── Student3_NeuralNet_Boonin.ipynb
 │   └── [final_evaluation].ipynb        # best model on the reporting set
 └── OUTPUT/                             # figures and tables saved by the notebooks
 ```
@@ -43,7 +43,7 @@ phishing-detection-ds4021/
 |---|---|---|
 | Griff | Student 1: Penalized logistic regression + Support vector machine | `NOTEBOOKS/Student1_LogReg_SVM_Berry.ipynb` |
 | Huda | Student 2: Random forest + Gradient boosting | `NOTEBOOKS/Student_2_IndividualComponent.ipynb` |
-| Will | Student 3: Neural network (PyTorch) | `NOTEBOOKS/[file].ipynb` |
+| Will | Student 3: Neural network (PyTorch) | `NOTEBOOKS/Student3_NeuralNet_Boonin.ipynb` |
 
 ## Shared modeling setup
 
