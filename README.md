@@ -12,10 +12,10 @@ Using all 87 features, with a feature selection step built into each model’s p
 
 ### 1. Software and platform
 
-- **Python**
-- **Environment:** Jupyter notebooks (run in Google Colab and/or locally)
-- **Packages:** pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch
-- **Operating system:** [e.g. macOS 15 / Windows 11 / Linux (Google Colab)]
+- **Python:** 3.13 (Google Colab) and 3.14 (local)
+- **Environment:** Jupyter notebooks, run in Google Colab and locally
+- **Packages:** pandas, numpy, scikit-learn, matplotlib, PyTorch (neural network only)
+- **Operating system:** Linux (Google Colab)
 
 ### 2. Folder map
 
@@ -32,9 +32,13 @@ phishing-detection-ds4021/
 │   ├── Student1_LogReg_SVM_Berry.ipynb 
 │   ├── Student_2_IndividualComponent.ipynb                    
 │   ├── Student3_NeuralNet_Boonin.ipynb
-│   └── Final_Evaluation_Notebook.ipynb  # best model on the reporting set
-└── OUTPUT/                                # figures and tables saved by the notebooks
-```
+│   └── Final_Evaluation_Notebook.ipynb    # best model on the reporting set
+└── OUTPUT/                                # figures (.png) and tables (.csv) saved by the notebooks
+    ├── descriptive_*                      # 6 figures + 4 tables from descriptive_analysis.ipynb
+    ├── student1_*                         # Student 1 results (logistic regression, SVM)
+    ├── student2_*                         # Student 2 results (random forest, gradient boosting)
+    ├── student3_*                         # Student 3 results (neural network)
+    └── final_*                            # final model comparison and reporting-set evaluation
 
   
 ### 3. Group member responsibilities
@@ -72,7 +76,7 @@ doi: [10.17632/c2gw7fy2j4.3](https://doi.org/10.17632/c2gw7fy2j4.3), file `datas
 | File | Rows | Use |
 |---|---|---|
 | `phishing_train.csv` | 9,144 (80%) | All exploration, tuning, cross-validation |
-| `phishing_reporting.csv` | 2,286 (20%) | **Untouched until the final evaluation.** Do not open, plot or summarize it before then. |
+| `phishing_reporting.csv` | 2,286 (20%) | **Used only once, in the final evaluation notebook to evaluate our selected model. |
 
 The split is stratified on `status` with `random_state=42`. To reproduce it:
 
@@ -84,7 +88,7 @@ The script downloads the original file into `Data/raw/` (not committed, so the f
 loaded by accident), checks its SHA-256 against the published version, and rewrites the two CSVs
 identically.
 
-### Notes for later
+### Data Notes
 
 - One URL appears twice (both labeled phishing, with different feature values); 174 rows share an
   identical feature vector with another row. All rows were kept so the reporting set is 20% of the
