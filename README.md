@@ -32,7 +32,7 @@ phishing-detection-ds4021/
 │   ├── Student1_LogReg_SVM_Berry.ipynb 
 │   ├── Student_2_IndividualComponent.ipynb                    
 │   ├── Student3_NeuralNet_Boonin.ipynb
-│   └── [Final_Evaluation_Notebook].ipynb  # best model on the reporting set
+│   └── Final_Evaluation_Notebook.ipynb  # best model on the reporting set
 └── OUTPUT/                                # figures and tables saved by the notebooks
 ```
 
