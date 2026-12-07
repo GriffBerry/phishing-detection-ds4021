@@ -28,7 +28,7 @@ phishing-detection-ds4021/
 │   ├── phishing_train.csv              # 80% training set
 │   └── phishing_reporting.csv          # 20% reporting set (final evaluation only)
 ├── NOTEBOOKS/
-│   ├── [descriptive_analysis].ipynb    # exploratory visualizations + summary statistics
+│   ├── descriptive_analysis.ipynb      # exploratory visualizations + summary statistics
 │   ├── Student1_LogReg_SVM_Berry.ipynb 
 │   ├── Student_2_IndividualComponent.ipynb                    
 │   ├── Student3_NeuralNet_Boonin.ipynb
