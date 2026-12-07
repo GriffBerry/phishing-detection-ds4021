@@ -1,0 +1,6 @@
+,Reporting set,Cross-validation (mean)
+Accuracy,0.9641,0.9677
+ROC AUC,0.9931,0.9939
+F1 (phishing),0.9644,0.9677
+Precision (phishing),0.9569,
+Recall (phishing),0.972,

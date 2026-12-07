@@ -1,0 +1,41 @@
+Feature,Group,Importance
+google_index,External service,0.5705
+page_rank,External service,0.1122
+nb_hyperlinks,Page content,0.0882
+nb_www,URL,0.0434
+domain_age,External service,0.0279
+nb_qm,URL,0.0171
+phish_hints,URL,0.0146
+length_hostname,URL,0.0106
+length_words_raw,URL,0.0093
+longest_word_path,URL,0.0085
+length_url,URL,0.008
+nb_slash,URL,0.0074
+domain_registration_length,External service,0.0069
+ratio_intHyperlinks,Page content,0.0068
+safe_anchor,Page content,0.0067
+longest_words_raw,URL,0.0066
+ratio_digits_host,URL,0.0064
+nb_dots,URL,0.0064
+avg_word_path,URL,0.0054
+ratio_digits_url,URL,0.0051
+ratio_extRedirection,Page content,0.0045
+avg_word_host,URL,0.004
+shortest_word_host,URL,0.0034
+domain_with_copyright,Page content,0.0034
+domain_in_title,Page content,0.0028
+avg_words_raw,URL,0.0023
+links_in_tags,Page content,0.002
+external_favicon,Page content,0.002
+empty_title,Page content,0.0014
+ratio_extMedia,Page content,0.0014
+ratio_intMedia,Page content,0.0012
+nb_eq,URL,0.001
+statistical_report,URL,0.0007
+nb_com,URL,0.0006
+nb_and,URL,0.0005
+prefix_suffix,URL,0.0002
+ip,URL,0.0002
+abnormal_subdomain,URL,0.0002
+tld_in_subdomain,URL,0.0
+nb_at,URL,0.0
