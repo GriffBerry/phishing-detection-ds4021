@@ -39,7 +39,7 @@ phishing-detection-ds4021/
     ├── student2_*                         # Student 2 results (random forest, gradient boosting)
     ├── student3_*                         # Student 3 results (neural network)
     └── final_*                            # final model comparison and reporting-set evaluation
-
+```
   
 ### 3. Group member responsibilities
 
@@ -76,7 +76,7 @@ doi: [10.17632/c2gw7fy2j4.3](https://doi.org/10.17632/c2gw7fy2j4.3), file `datas
 | File | Rows | Use |
 |---|---|---|
 | `phishing_train.csv` | 9,144 (80%) | All exploration, tuning, cross-validation |
-| `phishing_reporting.csv` | 2,286 (20%) | **Used only once, in the final evaluation notebook to evaluate our selected model. |
+| `phishing_reporting.csv` | 2,286 (20%) | Used only once, in the final evaluation notebook to evaluate our selected model. |
 
 The split is stratified on `status` with `random_state=42`. To reproduce it:
 
